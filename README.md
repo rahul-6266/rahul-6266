@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rahul (`rahul-6266`)
 
-<!--
-**rahul-6266/rahul-6266** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical, cross-platform developer tools in **Python** and explore digital hardware design with **Verilog**.
 
-Here are some ideas to get you started:
+## Current Focus
+- Building reliable, zero-dependency CLI tools for repository onboarding, OSS readiness, and developer productivity.
+- Writing clean documentation, automated tests, and cross-platform GitHub Actions workflows.
+- Contributing bug fixes, tests, and documentation improvements to open-source projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- **[repopilot](https://github.com/rahul-6266/repopilot)** — Cross-platform Python CLI for deterministic repository onboarding, OSS readiness, and CI/security hygiene audits.
+- **[vtestgen](https://github.com/rahul-6266/vtestgen)** — Lightweight Python CLI that parses Verilog modules and generates ready-to-simulate testbench skeletons.
+
+## Tech Stack
+- **Languages:** Python, Verilog, HTML
+- **Tooling:** Git, GitHub Actions, unittest / pytest

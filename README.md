@@ -1,18 +1,70 @@
-# Hi, I'm Rahul (`rahul-6266`)
+# Rahul R (`rahul-6266`)
 
-I build practical, cross-platform developer tools in **Python** and synthesizable digital hardware IP cores in **Verilog**.
+**B.E. Electronics & Communication Engineering (VLSI Specialization, Graduating May 2027)**  
+Aspiring **ASIC Design Verification (DV)**, **RTL Design**, and **SoC Verification Engineer** building reproducible, CI-verified hardware IP, self-checking verification environments, and EDA automation tools.
 
-## Developer & EDA Tooling (Python)
-- **[repopilot](https://github.com/rahul-6266/repopilot)** — Cross-platform Python CLI for deterministic repository onboarding, OSS readiness, and CI/security hygiene audits.
-- **[vtestgen](https://github.com/rahul-6266/vtestgen)** — Lightweight Python CLI that parses Verilog modules and generates ready-to-simulate testbench skeletons.
+---
 
-## VLSI / Verilog RTL IP Cores (Icarus Verilog CI-Verified)
-- **[verilog-uart](https://github.com/rahul-6266/verilog-uart)** — Parameterized 8N1 UART TX/RX core with self-checking loopback testbench.
-- **[verilog-spi-master](https://github.com/rahul-6266/verilog-spi-master)** — Parameterized SPI Master (Mode 0) with self-checking testbench.
-- **[verilog-fifo](https://github.com/rahul-6266/verilog-fifo)** — Parameterized synchronous FIFO with full/empty flags and self-checking testbench.
-- **[verilog-alu-risc](https://github.com/rahul-6266/verilog-alu-risc)** — Parameterized 32-bit RISC-style ALU (8 ops, zero/carry flags).
-- **[verilog-pwm-timer](https://github.com/rahul-6266/verilog-pwm-timer)** — Parameterized PWM generator with configurable resolution.
+## Technical Focus
 
-## Tech Stack
-- **Languages:** Python, Verilog, HTML
-- **Tooling:** Git, GitHub Actions, Icarus Verilog (`iverilog`), unittest / pytest
+- **RTL Design & Digital Systems:** Verilog HDL, SystemVerilog, parameterized IP cores, FSMs, pipelining, bus protocols, memory & DMA controllers
+- **Functional Verification:** Self-checking testbenches, transaction-level drivers/monitors, golden reference models, scoreboards, constrained-random stimulus, SVA, functional coverage, mutation testing
+- **VLSI Domains:** Clock Domain Crossing (CDC) fundamentals, DFT & March C- MBIST, low-power clock gating (ICG), ASIC RTL-to-synthesis flow (Yosys / OpenLane)
+- **Scripting & EDA Automation:** Python CLI tooling, regression automation, GitHub Actions CI (`Verilator`, `Icarus Verilog`, `Yosys`)
+
+---
+
+## Featured VLSI Portfolio ([`advanced-vlsi-portfolio`](https://github.com/rahul-6266/advanced-vlsi-portfolio))
+
+All 10 projects below are lint-checked with **Verilator 5.032 (`--lint-only -Wall`, 0 warnings)** and simulated with **Icarus Verilog (`-g2012 -Wall`)** in GitHub Actions CI:
+
+| Project | Technical Summary | Technologies | Verified Evidence |
+| :--- | :--- | :--- | :--- |
+| [**`axi4-verification-platform`**](https://github.com/rahul-6266/axi4-verification-platform) | AMBA AXI4-Lite slave + scoped AXI4-Full burst extension with driver, monitor, scoreboard, SVA & formal wrapper | Verilog, SystemVerilog, Python | 133 AXI4-Lite txns + AXI4 bursts + 3/3 mutation kills |
+| [**`riscv32i-pipelined-core`**](https://github.com/rahul-6266/riscv32i-pipelined-core) | 5-stage pipelined RV32I processor with forwarding, load-use stalling & branch flushing | Verilog, SystemVerilog | 49 retired instructions verified vs. Golden ISS |
+| [**`async-fifo-cdc-verification`**](https://github.com/rahul-6266/async-fifo-cdc-verification) | Dual-clock asynchronous FIFO with Gray-code pointers, 2-FF CDC & reset synchronizers | Verilog, SystemVerilog | 240 cross-domain transfers across 3 clock regimes |
+| [**`sram-controller-mbist`**](https://github.com/rahul-6266/sram-controller-mbist) | Parameterized SRAM controller with March C- MBIST engine & fault-injection wrapper | Verilog, SystemVerilog | Fault-free pass + SA0, SA1 & 0→1 TF detection |
+| [**`rtl-to-gdsii-asic-flow`**](https://github.com/rahul-6266/rtl-to-gdsii-asic-flow) | Reproducible ASIC flow targeting `alu32` with Yosys synthesis & OpenLane/Sky130 config | Verilog, Yosys, OpenLane, SDC | Verilator 0 warn + RTL sim + Yosys 0.52 (1,580 cells) |
+| [**`noc-router-4port`**](https://github.com/rahul-6266/noc-router-4port) | 4-port (N/E/S/W) NoC router with 2 VCs, XY routing & round-robin arbitration | Verilog, SystemVerilog | 120/120 packets routed in 67 cycles |
+| [**`multi-channel-dma-controller`**](https://github.com/rahul-6266/multi-channel-dma-controller) | 4-channel programmable DMA with priority arbitration, wait-states & W1C IRQ | Verilog, SystemVerilog | Concurrent priority transfers & error IRQ passed |
+| [**`low-power-rtl-design`**](https://github.com/rahul-6266/low-power-rtl-design) | Glitch-free ICG clock-gating abstraction & idle-detection power-state FSM | Verilog, SystemVerilog | Gated/ungated equivalence (29 vs 53 clk edges) |
+| [**`systolic-array-accelerator`**](https://github.com/rahul-6266/systolic-array-accelerator) | Parameterized 4×4 output-stationary signed fixed-point MAC systolic array | Verilog, SystemVerilog, Python | 20 Python ref checks + 11 signed 4×4 matmuls |
+| [**`ddr3-memory-controller`**](https://github.com/rahul-6266/ddr3-memory-controller) | Scoped DDR3 SDRAM controller model with init FSM, open-row tracking & auto-refresh | Verilog, SystemVerilog | 24 multi-bank R/W + 15 auto-refreshes passed |
+
+---
+
+## Developer & EDA Tools
+
+- [**`repopilot`**](https://github.com/rahul-6266/repopilot) — Cross-platform Python CLI for repository onboarding, OSS readiness, and CI/security hygiene audits (`v0.1.0`, CI 6/6 matrix pass).
+- [**`vtestgen`**](https://github.com/rahul-6266/vtestgen) — Python CLI that parses ANSI-style Verilog modules and generates ready-to-simulate testbench skeletons (`v0.1.0`, CI 6/6 matrix pass).
+- [**`human-diagram-mcp`**](https://github.com/rahul-6266/human-diagram-mcp) — Zero-dependency MCP AI plugin generating clean Mermaid and Unicode/ASCII block & sequence diagrams (CI 6/6 pass).
+- [**`prompt-guard-mcp`**](https://github.com/rahul-6266/prompt-guard-mcp) — Zero-dependency MCP AI plugin for secret redaction and prompt token estimation (CI 6/6 pass).
+
+---
+
+## Earlier RTL & Hardware Projects
+
+- [**`aes128-project`**](https://github.com/rahul-6266/aes128-project) — Synthesizable AES-128 encryption/decryption core (Basys3 target, 8/8 Icarus Verilog testbenches + Python reference model).
+- Foundational parameterized Verilog IP cores (all Icarus Verilog CI-verified): [**`verilog-uart`**](https://github.com/rahul-6266/verilog-uart) · [**`verilog-spi-master`**](https://github.com/rahul-6266/verilog-spi-master) · [**`verilog-fifo`**](https://github.com/rahul-6266/verilog-fifo) · [**`verilog-alu-risc`**](https://github.com/rahul-6266/verilog-alu-risc) · [**`verilog-pwm-timer`**](https://github.com/rahul-6266/verilog-pwm-timer)
+
+---
+
+## Technology Stack
+
+- **Languages:** Verilog, SystemVerilog, Python
+- **EDA & Simulation:** Icarus Verilog, Verilator, Yosys, OpenLane, GTKWave, AMD Vivado
+- **Development:** Git, GitHub, GitHub Actions, VS Code, Linux
+
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahul-6266&show_icons=true&theme=default&hide_border=true)
+
+---
+
+## Contact
+
+- **GitHub:** [github.com/rahul-6266](https://github.com/rahul-6266)
+- **LinkedIn:** *(Add your LinkedIn profile URL)*
+- **Email:** *(Add your professional email)*

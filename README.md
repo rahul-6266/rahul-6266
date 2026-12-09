@@ -1,9 +1,9 @@
-# Rahul R (`rahul-6266`)
+# R Rahul (`rahul-6266`)
 
 **B.E. Electronics & Communication Engineering (VLSI Specialization, May 2027)**  
 **Sri Venkateshwara College of Engineering, Sriperumbudur**
 
-Aspiring **ASIC Design Verification (DV)**, **RTL Design**, and **SoC Verification Engineer**. Currently enrolled in **Maven Silicon Advanced VLSI Design & Verification** training *(in progress)*, building reproducible, CI-verified Verilog/SystemVerilog projects and Python EDA automation tools.
+Aspiring **ASIC Design Verification (DV)**, **RTL Design**, and **SoC Verification Engineer**, building reproducible, CI-verified Verilog/SystemVerilog projects and Python EDA automation tools.
 
 ---
 
@@ -58,10 +58,9 @@ All 10 projects below are lint-checked with **Verilator 5.032 (`--lint-only -Wal
 
 ---
 
-## Education & Training
+## Education
 
 - **B.E. in Electronics and Communication Engineering (VLSI Specialization)** — Sri Venkateshwara College of Engineering, Sriperumbudur *(Expected May 2027)*
-- **Advanced VLSI Design & Verification Training** — Maven Silicon *(Currently Enrolled — In Progress)*
 
 ---
 

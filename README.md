@@ -51,7 +51,7 @@ All 10 projects below are lint-checked with **Verilator 5.032 (`--lint-only -Wal
 
 ## Technical Skills & EDA Environments
 
-- **Languages:** Verilog HDL, SystemVerilog (testbenches & assertions), Python, HTML
+- **Languages:** Verilog HDL, SystemVerilog (foundational theory & basic testbench constructs), Python, HTML
 - **EDA & Simulation (CI-Verified):** Icarus Verilog, Verilator (`5.032`), Yosys (`0.52`)
 - **EDA & FPGA Tools (Local / Configured):** AMD Vivado (`2025.1`), GTKWave, OpenLane / Sky130 *(config only)*
 - **Development:** Git, GitHub, GitHub Actions, VS Code, Linux
@@ -67,5 +67,3 @@ All 10 projects below are lint-checked with **Verilator 5.032 (`--lint-only -Wal
 ## Contact
 
 - **GitHub:** [github.com/rahul-6266](https://github.com/rahul-6266)
-- **LinkedIn:** *(Add your LinkedIn profile URL)*
-- **Email:** *(Add your professional email)*
